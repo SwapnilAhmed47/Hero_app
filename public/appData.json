@@ -1,0 +1,362 @@
+[
+  {
+    "image": "https://ibb.co.com/1tscd9y9",
+    "title": "TaskMaster Pro",
+    "companyName": "FlowTech Ltd.",
+    "id": 1,
+    "description": "Boost your productivity with AI-based task scheduling and reminders.",
+    "size": 56,
+    "reviews": 1320,
+    "ratingAvg": 4.5,
+    "downloads": 50000,
+    "ratings": [
+      { "name": "1 star", "count": 50 },
+      { "name": "2 star", "count": 70 },
+      { "name": "3 star", "count": 120 },
+      { "name": "4 star", "count": 400 },
+      { "name": "5 star", "count": 680 }
+    ]
+  },
+  {
+    "image": "https://ibb.co.com/tMFjkSqq",
+    "title": "FitTrack",
+    "companyName": "Healthify Labs",
+    "id": 2,
+    "description": "Track your fitness goals, workouts, and daily steps effortlessly.",
+    "size": 42,
+    "reviews": 980,
+    "ratingAvg": 4.2,
+    "downloads": 42000,
+    "ratings": [
+      { "name": "1 star", "count": 60 },
+      { "name": "2 star", "count": 100 },
+      { "name": "3 star", "count": 150 },
+      { "name": "4 star", "count": 300 },
+      { "name": "5 star", "count": 370 }
+    ]
+  },
+  {
+    "image": "https://ibb.co.com/BV4ZhbYG",
+    "title": "StudySphere",
+    "companyName": "EduSmart Co.",
+    "id": 3,
+    "description": "Access study materials, quizzes, and progress analytics for better learning.",
+    "size": 75,
+    "reviews": 2100,
+    "ratingAvg": 4.7,
+    "downloads": 89000,
+    "ratings": [
+      { "name": "1 star", "count": 100 },
+      { "name": "2 star", "count": 90 },
+      { "name": "3 star", "count": 200 },
+      { "name": "4 star", "count": 600 },
+      { "name": "5 star", "count": 1110 }
+    ]
+  },
+  {
+    "image": "https://ibb.co.com/MkhZD4VM",
+    "title": "NoteX",
+    "companyName": "SmartWrite Inc.",
+    "id": 4,
+    "description": "Organize your thoughts and ideas with cloud-synced smart notes.",
+    "size": 38,
+    "reviews": 740,
+    "ratingAvg": 4.1,
+    "downloads": 25000,
+    "ratings": [
+      { "name": "1 star", "count": 80 },
+      { "name": "2 star", "count": 60 },
+      { "name": "3 star", "count": 200 },
+      { "name": "4 star", "count": 250 },
+      { "name": "5 star", "count": 150 }
+    ]
+  },
+  {
+    "image": "https://ibb.co.com/hR2XqKGc",
+    "title": "PhotoBlend",
+    "companyName": "Pixel Forge",
+    "id": 5,
+    "description": "Create stunning photo collages and AI-powered edits in seconds.",
+    "size": 68,
+    "reviews": 1750,
+    "ratingAvg": 4.6,
+    "downloads": 62000,
+    "ratings": [
+      { "name": "1 star", "count": 90 },
+      { "name": "2 star", "count": 80 },
+      { "name": "3 star", "count": 200 },
+      { "name": "4 star", "count": 500 },
+      { "name": "5 star", "count": 880 }
+    ]
+  },
+  {
+    "image": "https://ibb.co.com/tMFjkSqq",
+    "title": "SoundWave",
+    "companyName": "EchoStream",
+    "id": 6,
+    "description": "Stream your favorite music and discover trending artists.",
+    "size": 85,
+    "reviews": 3120,
+    "ratingAvg": 4.8,
+    "downloads": 150000,
+    "ratings": [
+      { "name": "1 star", "count": 120 },
+      { "name": "2 star", "count": 150 },
+      { "name": "3 star", "count": 300 },
+      { "name": "4 star", "count": 700 },
+      { "name": "5 star", "count": 1850 }
+    ]
+  },
+  {
+    "image": "https://ibb.co.com/MkhZD4VM",
+    "title": "WeatherNow",
+    "companyName": "SkyCast Tech",
+    "id": 7,
+    "description": "Get real-time weather updates, forecasts, and alerts worldwide.",
+    "size": 49,
+    "reviews": 1620,
+    "ratingAvg": 4.3,
+    "downloads": 53000,
+    "ratings": [
+      { "name": "1 star", "count": 100 },
+      { "name": "2 star", "count": 110 },
+      { "name": "3 star", "count": 250 },
+      { "name": "4 star", "count": 500 },
+      { "name": "5 star", "count": 660 }
+    ]
+  },
+  {
+    "image": "https://ibb.co.com/hR2XqKGc",
+    "title": "BudgetBuddy",
+    "companyName": "FinWise",
+    "id": 8,
+    "description": "Track your expenses and save more with smart financial insights.",
+    "size": 41,
+    "reviews": 890,
+    "ratingAvg": 4.4,
+    "downloads": 31000,
+    "ratings": [
+      { "name": "1 star", "count": 70 },
+      { "name": "2 star", "count": 90 },
+      { "name": "3 star", "count": 150 },
+      { "name": "4 star", "count": 300 },
+      { "name": "5 star", "count": 280 }
+    ]
+  },
+  {
+    "image": "https://ibb.co.com/1tscd9y9",
+    "title": "Langify",
+    "companyName": "PolyLingua",
+    "id": 9,
+    "description": "Learn new languages fast with gamified lessons and daily goals.",
+    "size": 62,
+    "reviews": 1990,
+    "ratingAvg": 4.7,
+    "downloads": 78000,
+    "ratings": [
+      { "name": "1 star", "count": 80 },
+      { "name": "2 star", "count": 90 },
+      { "name": "3 star", "count": 200 },
+      { "name": "4 star", "count": 500 },
+      { "name": "5 star", "count": 1120 }
+    ]
+  },
+  {
+    "image": "https://ibb.co.com/BV4ZhbYG",
+    "title": "MindCalm",
+    "companyName": "ZenWorks",
+    "id": 10,
+    "description": "Relax with meditation sessions, nature sounds, and sleep music.",
+    "size": 58,
+    "reviews": 1350,
+    "ratingAvg": 4.5,
+    "downloads": 49000,
+    "ratings": [
+      { "name": "1 star", "count": 60 },
+      { "name": "2 star", "count": 70 },
+      { "name": "3 star", "count": 200 },
+      { "name": "4 star", "count": 400 },
+      { "name": "5 star", "count": 620 }
+    ]
+  },
+  {
+    "image": "https://ibb.co.com/MkhZD4VM",
+    "title": "CookBook+",
+    "companyName": "FoodEase",
+    "id": 11,
+    "description": "Find and save thousands of easy recipes for every meal type.",
+    "size": 67,
+    "reviews": 1480,
+    "ratingAvg": 4.6,
+    "downloads": 55000,
+    "ratings": [
+      { "name": "1 star", "count": 70 },
+      { "name": "2 star", "count": 80 },
+      { "name": "3 star", "count": 200 },
+      { "name": "4 star", "count": 450 },
+      { "name": "5 star", "count": 680 }
+    ]
+  },
+  {
+    "image": "https://ibb.co.com/tMFjkSqq",
+    "title": "CryptoVault",
+    "companyName": "BlockLabs",
+    "id": 12,
+    "description": "Securely track and manage all your crypto assets in one place.",
+    "size": 53,
+    "reviews": 960,
+    "ratingAvg": 4.3,
+    "downloads": 35000,
+    "ratings": [
+      { "name": "1 star", "count": 80 },
+      { "name": "2 star", "count": 100 },
+      { "name": "3 star", "count": 160 },
+      { "name": "4 star", "count": 300 },
+      { "name": "5 star", "count": 320 }
+    ]
+  },
+  {
+    "image": "https://ibb.co.com/hR2XqKGc",
+    "title": "TravelMate",
+    "companyName": "JourneyX",
+    "id": 13,
+    "description": "Plan your trips, find hotels, and explore new destinations easily.",
+    "size": 89,
+    "reviews": 2100,
+    "ratingAvg": 4.8,
+    "downloads": 97000,
+    "ratings": [
+      { "name": "1 star", "count": 100 },
+      { "name": "2 star", "count": 130 },
+      { "name": "3 star", "count": 200 },
+      { "name": "4 star", "count": 600 },
+      { "name": "5 star", "count": 1070 }
+    ]
+  },
+  {
+    "image": "https://ibb.co.com/1tscd9y9",
+    "title": "NewsEdge",
+    "companyName": "InfoFeed Media",
+    "id": 14,
+    "description": "Stay ahead with AI-curated news from trusted global sources.",
+    "size": 47,
+    "reviews": 880,
+    "ratingAvg": 4.4,
+    "downloads": 41000,
+    "ratings": [
+      { "name": "1 star", "count": 60 },
+      { "name": "2 star", "count": 80 },
+      { "name": "3 star", "count": 150 },
+      { "name": "4 star", "count": 300 },
+      { "name": "5 star", "count": 290 }
+    ]
+  },
+  {
+    "image": "https://ibb.co.com/BV4ZhbYG",
+    "title": "TimeBox",
+    "companyName": "FocusWare",
+    "id": 15,
+    "description": "Manage your time effectively with Pomodoro timers and task tracking.",
+    "size": 34,
+    "reviews": 720,
+    "ratingAvg": 4.2,
+    "downloads": 28000,
+    "ratings": [
+      { "name": "1 star", "count": 60 },
+      { "name": "2 star", "count": 70 },
+      { "name": "3 star", "count": 130 },
+      { "name": "4 star", "count": 250 },
+      { "name": "5 star", "count": 210 }
+    ]
+  },
+  {
+    "image": "https://ibb.co.com/tMFjkSqq",
+    "title": "PetPal",
+    "companyName": "Animalia Ltd.",
+    "id": 16,
+    "description": "Track your pet’s health, diet, and appointments with ease.",
+    "size": 39,
+    "reviews": 650,
+    "ratingAvg": 4.1,
+    "downloads": 23000,
+    "ratings": [
+      { "name": "1 star", "count": 50 },
+      { "name": "2 star", "count": 60 },
+      { "name": "3 star", "count": 150 },
+      { "name": "4 star", "count": 220 },
+      { "name": "5 star", "count": 170 }
+    ]
+  },
+  {
+    "image": "https://ibb.co.com/MkhZD4VM",
+    "title": "MovieVerse",
+    "companyName": "StreamWorld",
+    "id": 17,
+    "description": "Browse trending movies and reviews with personalized suggestions.",
+    "size": 90,
+    "reviews": 3200,
+    "ratingAvg": 4.9,
+    "downloads": 125000,
+    "ratings": [
+      { "name": "1 star", "count": 150 },
+      { "name": "2 star", "count": 100 },
+      { "name": "3 star", "count": 300 },
+      { "name": "4 star", "count": 600 },
+      { "name": "5 star", "count": 2050 }
+    ]
+  },
+  {
+    "image": "https://ibb.co.com/hR2XqKGc",
+    "title": "ChatWave",
+    "companyName": "TalkSphere",
+    "id": 18,
+    "description": "Fast and secure messaging with real-time translation support.",
+    "size": 52,
+    "reviews": 2700,
+    "ratingAvg": 4.7,
+    "downloads": 94000,
+    "ratings": [
+      { "name": "1 star", "count": 110 },
+      { "name": "2 star", "count": 130 },
+      { "name": "3 star", "count": 250 },
+      { "name": "4 star", "count": 700 },
+      { "name": "5 star", "count": 1510 }
+    ]
+  },
+  {
+    "image": "https://ibb.co.com/BV4ZhbYG",
+    "title": "EcoTrack",
+    "companyName": "GreenFuture",
+    "id": 19,
+    "description": "Monitor your carbon footprint and join challenges to go green.",
+    "size": 44,
+    "reviews": 870,
+    "ratingAvg": 4.3,
+    "downloads": 37000,
+    "ratings": [
+      { "name": "1 star", "count": 60 },
+      { "name": "2 star", "count": 70 },
+      { "name": "3 star", "count": 180 },
+      { "name": "4 star", "count": 300 },
+      { "name": "5 star", "count": 260 }
+    ]
+  },
+  {
+    "image": "https://ibb.co.com/1tscd9y9",
+    "title": "Artify",
+    "companyName": "DesignLab",
+    "id": 20,
+    "description": "Draw, paint, and share digital art using AI-assisted tools.",
+    "size": 65,
+    "reviews": 2000,
+    "ratingAvg": 4.8,
+    "downloads": 86000,
+    "ratings": [
+      { "name": "1 star", "count": 90 },
+      { "name": "2 star", "count": 100 },
+      { "name": "3 star", "count": 200 },
+      { "name": "4 star", "count": 600 },
+      { "name": "5 star", "count": 1010 }
+    ]
+  }
+]
